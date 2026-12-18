@@ -1,0 +1,10 @@
+name: Feature or site request
+description: Suggest a feature or a site to support
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true
